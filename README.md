@@ -19,6 +19,16 @@
 
 ---
 
+### Sponsored by [WanderSim](https://wandersim.lol)
+
+[![WanderSim Banner](https://i.imgur.com/9RhO2Ik.png)](https://wandersim.lol)
+
+One API key. One balance. Your choice of models and providers.
+
+Access frontier and abliterated AI models through a single OpenAI-compatible API. Switch providers anytime without changing keys or topping up another account.
+
+---
+
 ## 🧬 What is this?
 
 A Python implementation of **TikTok Web's request signing mechanisms**, focused on generating and decoding:
