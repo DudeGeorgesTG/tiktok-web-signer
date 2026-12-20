@@ -19,9 +19,9 @@
 
 ---
 
-### Sponsored by [WanderSim](https://wandersim.lol)
+### Sponsored by [WanderSim](https://wandersim.lol/george)
 
-[![WanderSim Banner](https://i.imgur.com/9RhO2Ik.png)](https://wandersim.lol)
+[![WanderSim Banner](https://i.imgur.com/9RhO2Ik.png)](https://wandersim.lol/george)
 
 One API key. One balance. Your choice of models and providers.
 
